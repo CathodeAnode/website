@@ -18,7 +18,7 @@ export function SubdomainsSection(): ReactElement {
             </Stack>
 
             <styled.p css={{ textStyle: "body", color: "foreground.muted" }}>
-                Nothing (yet). Feel free to email me ideas!
+                Nothing (yet).
             </styled.p>
         </PageSection>
     );
